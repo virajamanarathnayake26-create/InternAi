@@ -1,2 +1,0 @@
-# InternAi
-Final project 
